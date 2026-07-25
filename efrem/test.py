@@ -1,5 +1,5 @@
 def calculator():
-    print("Simple Calculator")
+    print("Simple Calculators")
 
     num1 = float(input("Enter first number: "))
     operator = input("Enter operator (+, -, *, /): ")
