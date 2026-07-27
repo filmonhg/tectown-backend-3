@@ -6,18 +6,19 @@ player = None
 computer = random.choice(choices)
 
 while player not in choices:
-    player = str(input("Choose Rock, Paper or Scissors?")).capitalize() 
+    player = input("Choose Rock, Paper or Scissors?").strip().capitalize()
+    print(f"you typed: {player} the choices are: {choices}")
 
 print("Computer chooses: ", computer)
 print("You choose: ", player)
 
 if player == computer: 
-    print("It's a tie")
+    print("It's a tie 😐!")
 elif player == "Rock" and computer == "Scissors":
-    print("You win!")
+    print("You win 😀!")
 elif player == "Paper" and computer == "Rock":
-    print("You win!")
+    print("You win 😀!")
 elif player == "Scissors" and computer == "Paper":
-    print("You win!")
+    print("You win 😀!")
 else:
-    print("You lose!")
+    print("You lose 😒!")
